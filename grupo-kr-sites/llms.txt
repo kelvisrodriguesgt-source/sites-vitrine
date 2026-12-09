@@ -1,6 +1,6 @@
 # Grupo KR | Assessoria de Marketing
 
-> Criação de sites profissionais e gestão de tráfego pago (Google Ads e Meta Ads) para negócios de todo o Brasil, com contato direto pelo WhatsApp.
+> Criação de sites profissionais e gestão de tráfego pago (Google Ads e Meta Ads) para negócios de todo o Brasil, com contato direto pelo WhatsApp. Os dois serviços são contratados separadamente.
 
 ## Contato
 - Site: https://grupo-kr-sites.vercel.app/
@@ -8,15 +8,17 @@
 - Instagram: https://www.instagram.com/grupok.r/
 
 ## Serviços
-- Site profissional (pagamento único): página principal e uma página por serviço, textos focados em gerar contato no WhatsApp, SEO e segurança, Pixel, Analytics e rastreamento de cliques no WhatsApp, domínio e hospedagem por 1 ano, prévia antes do pagamento e uma rodada de ajustes.
-- Gestão de tráfego pago (mensal): campanha de pesquisa no Google e campanha no Meta para mensagens no WhatsApp, criativos com as fotos do cliente, ajustes semanais e relatório mensal. A verba de anúncio é paga pelo cliente direto às plataformas. Não inclui vídeos, relatórios diários nem o atendimento dos contatos gerados.
-
-- Plano de recorrência do site (opcional): suporte e hospedagem do site, contratados à parte depois do primeiro ano incluso.
+- Site profissional (pagamento único): https://grupo-kr-sites.vercel.app/sites
+  Uma página por serviço, textos focados em gerar contato no WhatsApp, SEO e segurança, Pixel, Analytics e rastreamento de cliques no WhatsApp, domínio e hospedagem por 1 ano, prévia antes do pagamento e uma rodada de ajustes. Há um plano de recorrência opcional de suporte e hospedagem do site.
+- Gestão de tráfego pago (mensal): https://grupo-kr-sites.vercel.app/trafego
+  Campanha de pesquisa no Google e campanha no Meta para mensagens no WhatsApp, criativos com as fotos do cliente, ajustes semanais e relatório mensal. A verba de anúncio é paga pelo cliente direto às plataformas. Não inclui vídeos, relatórios diários nem o atendimento dos contatos gerados. Ninguém garante quantidade de contatos ou vendas.
 
 ## Como funciona
-Conversa no WhatsApp, briefing, prévia do site antes do pagamento, ajustes e publicação (em geral entre 7 e 10 dias) e, se o cliente quiser, anúncios para levar o público até o site. Os valores são passados pelo WhatsApp depois de entender o negócio.
+Site: conversa no WhatsApp, briefing, prévia antes do pagamento e site no ar (em geral entre 7 e 10 dias).
+Tráfego: conversa, briefing, campanhas no ar, ajustes semanais e relatório mensal.
+Os valores são passados pelo WhatsApp depois de entender o negócio.
 
-## Exemplos
+## Exemplos de sites
 - Brasa Burger (hamburgueria, demonstração): https://brasa-burger-one.vercel.app
 - Forno Nero (pizzaria, demonstração): https://forno-nero-self.vercel.app
 - Celeste Odontologia (odontologia, demonstração): https://celeste-odontologia.vercel.app

@@ -112,8 +112,29 @@ section { padding: 92px 0; }
 .plan-txt .kind { margin-bottom: 4px; }
 .plan-txt b { font-family: var(--head); font-weight: 700; font-size: 24px; text-transform: uppercase; letter-spacing: .02em; line-height: 1.1; }
 
+.sv-line { color: var(--muted); font-size: 17px; margin: -8px 0 22px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; flex: 1; align-content: flex-start; }
+.chips li { display: inline-flex; align-items: center; gap: 10px; background: var(--surface); border-radius: 999px; padding: 6px 16px 6px 6px; font-size: 14px; font-weight: 500; color: var(--ink-2); }
+.chips .ic { width: 32px; height: 32px; padding: 7px; background: var(--gold); color: var(--ink); border-radius: 50%; }
+.feat.wide { grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 0; }
+.feat.wide li { background: var(--white); padding: 18px 20px; font-size: 16px; }
+.plan { margin-top: 24px; }
+
+/* visual do hero de tráfego */
+.adflow { position: relative; display: grid; grid-template-columns: auto 56px auto; align-items: center; justify-content: center; gap: 12px; background: #141414; border: 1px solid #262626; border-radius: 28px; padding: 44px 32px; box-shadow: 0 30px 70px rgba(0,0,0,.45); }
+.adflow .src { display: grid; gap: 28px; }
+.adflow .item, .adflow .dst { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.adflow .node { width: 88px; height: 88px; background: #1F1F1F; border: 1px solid #333; border-radius: 24px; margin-bottom: 10px; }
+.adflow .node.gold { background: var(--gold); border-color: var(--gold); width: 112px; height: 112px; border-radius: 30px; }
+.adflow .node .ic { width: 38px; height: 38px; }
+.adflow .node.gold .ic { width: 48px; height: 48px; }
+.adflow b { font-family: var(--head); font-weight: 700; font-size: 20px; letter-spacing: .04em; text-transform: uppercase; color: var(--white); }
+.adflow small { color: var(--gray); font-size: 13px; margin-top: 2px; }
+.adflow .arr { color: var(--gold); display: grid; place-items: center; }
+.adflow .arr .ic { width: 36px; height: 36px; stroke-width: 2.4; }
+
 /* COMO FUNCIONA */
-.steps { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; margin-top: 40px; }
+.steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin-top: 40px; }
 .steps li { background: var(--surface); border-top: 3px solid var(--ink); padding: 20px 18px 22px; display: flex; flex-direction: column; gap: 16px; }
 .steps .n { font-family: var(--head); font-weight: 700; font-size: 14px; letter-spacing: .2em; color: #8A6D2F; }
 .steps .ic { width: 38px; height: 38px; color: var(--ink); }
@@ -245,9 +266,9 @@ footer .fl a.legal { text-decoration: underline; text-underline-offset: 3px; }
 details { border-radius: 0; }
 
 @media (max-width: 1020px) {
-  .steps { grid-template-columns: repeat(3, 1fr); }
   .who-grid { grid-template-columns: 1fr 1fr; }
   .ex { grid-template-columns: 1fr 1fr; }
+  .feat.wide { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 920px) {
   .top nav { display: none; }
@@ -271,7 +292,6 @@ details { border-radius: 0; }
   .consent { bottom: 84px; }
 }
 @media (max-width: 640px) {
-  .steps { grid-template-columns: 1fr 1fr; }
   .ex { grid-template-columns: 1fr; }
   .who-grid { grid-template-columns: 1fr 1fr; }
   .who-grid li { font-size: 16px; padding: 22px 16px 20px; gap: 20px; }
@@ -288,7 +308,14 @@ details { border-radius: 0; }
   .flow small { font-size: 12px; }
   .flow .arrow { width: 24px; height: 76px; }
   .flow .arrow .ic { width: 22px; height: 22px; }
-  .feat { grid-template-columns: 1fr; }
+  .feat, .feat.wide { grid-template-columns: 1fr; }
+  .adflow { padding: 30px 16px; gap: 6px; grid-template-columns: auto 36px auto; }
+  .adflow .node { width: 68px; height: 68px; border-radius: 20px; }
+  .adflow .node.gold { width: 88px; height: 88px; }
+  .adflow .node .ic { width: 30px; height: 30px; }
+  .adflow b { font-size: 16px; }
+  .adflow small { font-size: 12px; }
+  .adflow .arr .ic { width: 28px; height: 28px; }
   .feat li { font-size: 15px; }
   .feat .ic { width: 42px; height: 42px; padding: 9px; }
   .steps li { padding: 16px 14px 18px; }
