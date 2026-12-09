@@ -22,6 +22,7 @@ Os valores são passados pelo WhatsApp depois de entender o negócio.
 - Brasa Burger (hamburgueria, demonstração): https://brasa-burger-one.vercel.app
 - Forno Nero (pizzaria, demonstração): https://forno-nero-self.vercel.app
 - Celeste Odontologia (odontologia, demonstração): https://celeste-odontologia.vercel.app
+- Studio Lótus (estética, demonstração): https://studio-lotus.vercel.app
 
 ## Privacidade
 - Política de Privacidade (LGPD): https://grupo-kr-sites.vercel.app/privacidade
