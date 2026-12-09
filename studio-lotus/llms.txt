@@ -1,0 +1,10 @@
+# Studio Lótus (site de demonstração)
+
+> Site de exemplo criado pelo Grupo KR para um estúdio de estética e bem-estar fictício. Não é um negócio real e não tem endereço, telefone nem avaliações reais.
+
+## Conteúdo
+- Tratamentos de exemplo: limpeza de pele, depilação a laser, massoterapia, drenagem, dermaplaning e auriculoterapia.
+- Agendamento pelo WhatsApp (nesta demonstração, as mensagens vão para o Grupo KR).
+
+## Quem criou
+- Grupo KR | Assessoria de Marketing: criação de sites e gestão de tráfego pago. https://grupo-kr-sites.vercel.app/
