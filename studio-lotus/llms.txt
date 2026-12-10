@@ -7,4 +7,4 @@
 - Agendamento pelo WhatsApp (nesta demonstração, as mensagens vão para o Grupo KR).
 
 ## Quem criou
-- Grupo KR | Assessoria de Marketing: criação de sites e gestão de tráfego pago. https://grupo-kr-sites.vercel.app/
+- Grupo KR | Assessoria de Marketing: criação de sites e gestão de tráfego pago. https://grupo-kr-vendas.vercel.app/

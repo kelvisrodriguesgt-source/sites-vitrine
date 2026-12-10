@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://grupo-kr-sites.vercel.app/sitemap.xml
+Sitemap: https://grupo-kr-vendas.vercel.app/sitemap.xml
