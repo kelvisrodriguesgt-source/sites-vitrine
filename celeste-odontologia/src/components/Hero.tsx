@@ -23,10 +23,10 @@ export function Hero() {
           height={1080}
           fetchPriority="high"
           decoding="async"
-          className="absolute inset-0 h-full w-full object-cover"
+          className="absolute inset-x-0 top-0 h-[70%] w-full object-cover object-top md:inset-0 md:h-full"
         />
       </picture>
-      <div className="absolute inset-0 bg-gradient-to-t from-abyss/85 via-navy/25 to-abyss/45" aria-hidden="true" />
+      <div className="absolute inset-0 bg-gradient-to-t from-abyss from-30% via-navy/10 via-65% to-abyss/30 md:from-abyss/80 md:from-0% md:via-navy/5 md:via-50%" aria-hidden="true" />
 
       <div className="relative z-10 flex min-h-[calc(100svh-1rem)] flex-col justify-end px-5 pb-8 pt-32 sm:min-h-[calc(100svh-1.5rem)] sm:px-12 sm:pb-14 lg:px-16">
         <div className="bubble fade-up fade-up-3 absolute right-4 top-24 max-w-[13rem] px-5 py-3 text-xs leading-snug sm:right-10 sm:top-32 sm:max-w-xs sm:text-sm lg:right-16">

@@ -4,7 +4,7 @@
     "segment": "Odontologia",
     "tagline": "Cuidado, estética e tecnologia para o seu bem-estar, hoje e amanhã.",
     "demo": true,
-    "demoNote": "Site demonstrativo — Grupo KR. Nome, contatos e dados são fictícios."
+    "demoNote": "Site demonstrativo — Grupo KR. Nome, contatos, equipe e dados são fictícios. Imagens ilustrativas geradas por IA."
   },
   "contact": {
     "whatsapp": "5500999990000",
@@ -50,14 +50,14 @@
   ],
   "images": {
     "hero": "/img/hero.webp",
-    "heroAlt": "Ambiente da Celeste Odontologia com iluminação suave e acabamento em tons de azul",
+    "heroAlt": "Mulher sorrindo na recepção elegante da Celeste Odontologia (imagem ilustrativa)",
     "heroMobile": "/img/hero-mobile.webp",
     "reception": "/img/recepcao.webp",
-    "receptionAlt": "Recepção da Celeste Odontologia",
+    "receptionAlt": "Recepção elegante da Celeste Odontologia, em tons de azul-marinho e champagne (imagem ilustrativa)",
     "clinicRoom": "/img/consultorio.webp",
-    "clinicRoomAlt": "Consultório moderno e confortável da Celeste Odontologia",
+    "clinicRoomAlt": "Consultório moderno com cadeira branca e janela ampla (imagem ilustrativa)",
     "technology": "/img/tecnologia.webp",
-    "technologyAlt": "Equipamento digital de diagnóstico odontológico",
+    "technologyAlt": "Scanner intraoral e planejamento digital do sorriso em tela (imagem ilustrativa)",
     "ctaFinal": "/img/cta-final.webp"
   }
 }

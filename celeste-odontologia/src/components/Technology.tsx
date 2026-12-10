@@ -23,7 +23,7 @@ export function Technology() {
 
         <div className="mt-12 grid gap-4 lg:grid-cols-12">
           <div className="plate relative min-h-[22rem] bg-ocean lg:col-span-7 lg:min-h-[34rem]">
-            <img src={images.technology} alt={images.technologyAlt} width={900} height={675} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
+            <img src={images.technology} alt={images.technologyAlt} width={1200} height={900} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-abyss/75 via-transparent to-transparent" aria-hidden="true" />
             <div className="absolute inset-x-3 bottom-3 space-y-3 sm:inset-x-5 sm:bottom-5">
               {onPhoto.map((item) => (

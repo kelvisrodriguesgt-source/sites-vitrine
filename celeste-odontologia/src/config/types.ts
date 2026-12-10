@@ -116,6 +116,9 @@ export interface TeamMember {
   /** Só aparece se preenchido. Nunca inventar registro profissional. */
   cro: string;
   bio: string;
+  /** Foto opcional (proporção 4:5). Sem foto, aparecem as iniciais. */
+  image?: string;
+  imageAlt?: string;
 }
 
 export interface Step {

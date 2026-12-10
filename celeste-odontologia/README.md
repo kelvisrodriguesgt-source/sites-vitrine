@@ -33,10 +33,12 @@ O `npm run qa` usa o Playwright instalado na raiz do repositório `sites-vitrine
    | --- | --- | --- |
    | `hero.webp` | 16:9 | 1920 px, até 250 KB |
    | `hero-mobile.webp` | 3:4 | 900 px, até 250 KB (enquadrar o rosto ao centro) |
-   | `estetica`, `implantes`, `ortodontia`, `prevencao`, `tecnologia` (`.webp`) | 4:3 | 900 px, até 120 KB |
+   | `estetica`, `implantes`, `ortodontia`, `prevencao` (`.webp`) | 3:4 (retrato) | 900x1200 px, até 120 KB |
+   | `tecnologia.webp` | 4:3 | 1200 px, até 120 KB |
+   | `equipe-*.webp` (campos `image` e `imageAlt` em `team.json`) | 4:5 | 640x800 px, até 60 KB; sem foto, aparecem as iniciais |
    | `recepcao.webp` | 16:9 | 1600 px (também é usada no og-image e no vídeo) |
    | `consultorio.webp` | 1:1 | 900 px (aparece em círculo) |
-   | `cta-final.webp` | 16:9 | a recepção desfocada e escurecida |
+   | `cta-final.webp` | 16:9 | corredor ou detalhe da clínica, escurecido pelo site |
 
    Depois de trocar `recepcao.webp` (ou o nome/cidade), rode `node scripts/make-brand-assets.mjs` para refazer `og-image.jpg` e os ícones.
 4. **Vídeo**: o cartão de vídeo do topo abre um modal com um espaço reservado ("vídeo do cliente aqui"). Para um vídeo real, troque o conteúdo de `src/components/VideoModal.tsx` por um `<video>` hospedado no próprio site (a política de segurança bloqueia iframes de terceiros, exceto o mapa do Google).

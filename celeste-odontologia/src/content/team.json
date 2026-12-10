@@ -4,19 +4,25 @@
       "name": "Dra. Helena Duarte",
       "specialty": "Estética dental e dentística",
       "cro": "",
-      "bio": "Atuação em estética dental, com plano individual para cada paciente."
+      "bio": "Atuação em estética dental, com plano individual para cada paciente.",
+      "image": "/img/equipe-helena.webp",
+      "imageAlt": "Retrato ilustrativo de dentista de jaleco branco, sorrindo"
     },
     {
       "name": "Dr. Rafael Moura",
       "specialty": "Implantodontia",
       "cro": "",
-      "bio": "Atuação em reabilitação oral, com planejamento digital e acompanhamento."
+      "bio": "Atuação em reabilitação oral, com planejamento digital e acompanhamento.",
+      "image": "/img/equipe-rafael.webp",
+      "imageAlt": "Retrato ilustrativo de dentista de jaleco branco, sorrindo"
     },
     {
       "name": "Dra. Beatriz Lemos",
       "specialty": "Ortodontia",
       "cro": "",
-      "bio": "Atuação em alinhamento dental, com acompanhamento a cada etapa."
+      "bio": "Atuação em alinhamento dental, com acompanhamento a cada etapa.",
+      "image": "/img/equipe-beatriz.webp",
+      "imageAlt": "Retrato ilustrativo de dentista de jaleco branco, sorrindo"
     }
   ]
 }

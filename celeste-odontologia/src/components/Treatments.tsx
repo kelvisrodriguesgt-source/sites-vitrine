@@ -59,7 +59,7 @@ export function Treatments() {
           {treatments.map((tr) => (
             <li key={tr.id} className="relative aspect-[3/4] w-[82%] shrink-0 snap-start overflow-hidden rounded-[28px] bg-ocean sm:w-[46%] lg:w-[31%]">
               {tr.image ? (
-                <img src={tr.image} alt={tr.imageAlt || tr.title} width={900} height={675} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
+                <img src={tr.image} alt={tr.imageAlt || tr.title} width={900} height={1200} loading="lazy" decoding="async" className="absolute inset-0 h-full w-full object-cover" />
               ) : (
                 <div className="absolute inset-0 bg-gradient-to-br from-ocean to-navy" aria-hidden="true" />
               )}

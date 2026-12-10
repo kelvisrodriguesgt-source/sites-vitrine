@@ -42,9 +42,13 @@ export function Team({ admin }: { admin: ContentAdmin }) {
         <ul className="space-y-3">
           {list.map((m, i) => (
             <li key={`${m.name}-${i}`} className="a-card flex flex-col gap-4 p-4 sm:flex-row sm:items-center">
-              <span aria-hidden="true" className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-mist font-serif text-2xl font-semibold text-ocean">
-                {initials(m.name)}
-              </span>
+              {m.image ? (
+                <img src={m.image} alt="" width={56} height={56} className="h-14 w-14 shrink-0 rounded-full object-cover object-top" />
+              ) : (
+                <span aria-hidden="true" className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-mist font-serif text-2xl font-semibold text-ocean">
+                  {initials(m.name)}
+                </span>
+              )}
               <div className="min-w-0 flex-1">
                 <p className="font-serif text-2xl font-semibold leading-tight">{m.name}</p>
                 <p className="mt-0.5 text-sm text-navy/65">
@@ -104,7 +108,7 @@ function MemberEditor({ initial, isNew, onSave, onClose }: { initial: TeamMember
     if (m.specialty.trim().length < 3) e.specialty = 'Informe a especialidade.';
     setErrors(e);
     if (Object.keys(e).length) return;
-    onSave({ name: m.name.trim(), specialty: m.specialty.trim(), cro: m.cro.trim(), bio: m.bio.trim() });
+    onSave({ name: m.name.trim(), specialty: m.specialty.trim(), cro: m.cro.trim(), bio: m.bio.trim(), ...(m.image ? { image: m.image, imageAlt: m.imageAlt ?? '' } : {}) });
   };
   return (
     <Dialog open onClose={onClose} label={isNew ? 'Novo profissional' : 'Editar profissional'} variant="side" maxWidth="max-w-xl">
