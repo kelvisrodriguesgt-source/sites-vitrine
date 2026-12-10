@@ -9,7 +9,7 @@
   'use strict';
 
   var TRACKING = {
-    metaPixelId: '', // ex.: '123456789012345'
+    metaPixelId: '1422936516340136', 
     ga4Id: ''        // ex.: 'G-XXXXXXXXXX'
   };
 
