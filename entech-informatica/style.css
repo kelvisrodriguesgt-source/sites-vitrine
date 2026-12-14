@@ -308,3 +308,12 @@ footer address { font-style: normal; line-height: 1.7; }
 
 .hero { padding: 0; }
 .hero .eyebrow, .phero .eyebrow, .panel .eyebrow, .band .eyebrow { color: #9FD0F0; }
+
+.stack { display: grid; gap: 26px; }
+.fig { margin: 0; }
+.fig img { width: 100%; height: auto; border-radius: 20px; border: 1px solid var(--line); box-shadow: 0 24px 44px -28px rgba(16,32,47,.55); background: var(--bg); }
+.cols > .fig img { max-width: 680px; }
+.stack .fig img { max-width: 560px; }
+.cols .fig:last-child img { max-width: 360px; margin-left: auto; }
+.fig figcaption { font-size: 13.5px; color: var(--muted); margin-top: 10px; }
+@media (max-width: 1020px) { .cols .fig:last-child img { margin-left: 0; } }
