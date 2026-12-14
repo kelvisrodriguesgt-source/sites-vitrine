@@ -1,0 +1,33 @@
+# Entech Informática
+
+> Vendas e assistência técnica de informática, câmeras de segurança, relógio de ponto, telefonia e internet por fibra óptica em Pontes e Lacerda - MT. Desde 2006.
+
+## Contato
+- WhatsApp: (65) 99254-8571
+- Telefone: (65) 3266-4299
+- E-mail: entech@entechinformatica.com.br
+- Endereço: Av. Mal. Rondon, 2683 - Jardim Bela Vista, Pontes e Lacerda - MT, CEP 78250-000
+- Horário: segunda a sexta, 8h às 18h; sábado, 8h às 12h
+- Instagram: https://www.instagram.com/entechinformatica/
+
+## Serviços
+- Informática: computadores, notebooks, nobreaks, impressoras e assistência técnica
+- Câmeras de segurança, sistemas de vigilância e instalação
+- Equipamentos telefônicos e telefonia
+- Relógio de ponto e pontos eletrônicos
+- Internet por fibra óptica
+- Soluções para empresas: redes estruturadas, servidores, vigilância, ponto e telefonia
+
+## Sobre
+Empresa em atividade desde 2006, com showroom e mais de 3.000 itens em estoque. Missão: comercializar produtos e serviços de tecnologia com foco em qualidade, preço justo e inovação.
+
+## Páginas
+- https://entech-informatica.vercel.app/
+- https://entech-informatica.vercel.app/informatica
+- https://entech-informatica.vercel.app/seguranca-eletronica
+- https://entech-informatica.vercel.app/telefonia
+- https://entech-informatica.vercel.app/relogio-de-ponto
+- https://entech-informatica.vercel.app/internet-fibra-optica
+- https://entech-informatica.vercel.app/empresas
+- https://entech-informatica.vercel.app/sobre-nos
+- https://entech-informatica.vercel.app/contato
