@@ -1,0 +1,25 @@
+# Cheddar Hamburgueria
+
+> Hamburgueria gourmet em Pontes e Lacerda - MT. Atendimento no salão, para viagem e delivery pelo WhatsApp.
+
+## Contato
+- Endereço: Av. Bom Jesus, 1225 B, Centro, Pontes e Lacerda - MT, CEP 78250-000
+- WhatsApp: (65) 99607-6110
+- Instagram: https://www.instagram.com/cheddarhamburgueria/
+
+## Horários
+- Segunda-feira: 18h às 23h
+- Terça-feira: 17h45 às 23h
+- Quarta-feira: 18h às 23h
+- Quinta-feira: 18h às 23h
+- Sexta-feira: 18h às 23h
+- Sábado: 18h às 23h30
+- Domingo: 17h30 às 23h
+
+## Páginas
+- [Início](https://cheddar-hamburgueria.vercel.app/): visão geral e destaques
+- [Cardápio](https://cheddar-hamburgueria.vercel.app/cardapio): destaques de lanches e pratos
+- [Delivery](https://cheddar-hamburgueria.vercel.app/delivery): como pedir pelo WhatsApp
+- [Onde estamos](https://cheddar-hamburgueria.vercel.app/contato): endereço, horários e mapa
+
+Observação: prévia de site criada pelo Grupo KR, não indexada.

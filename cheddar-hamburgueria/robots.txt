@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cheddar-hamburgueria.vercel.app/sitemap.xml
